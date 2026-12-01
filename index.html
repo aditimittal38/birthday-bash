@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Birthday Thank You 🎀</title>
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🎀</text></svg>" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Pacifico&family=Quicksand:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="floaties" aria-hidden="true"></div>
+
+  <main>
+    <!-- 1. Welcome -->
+    <section id="page-welcome" class="page active">
+      <div class="card hero">
+        <figure class="hero-photo" hidden><img id="welcome-photo" alt="Aditi" /><button type="button" id="welcome-sticker" class="sticker" aria-label="Tap the cake">🎂</button></figure>
+        <h1 id="welcome-title"></h1>
+        <p id="welcome-message" class="message"></p>
+        <button id="btn-start" class="btn btn-primary"></button>
+      </div>
+      <div id="marquee" class="marquee" hidden>
+        <p id="marquee-title" class="marquee-title"></p>
+        <div class="marquee-viewport">
+          <div id="marquee-track" class="marquee-track"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. Choice -->
+    <section id="page-choice" class="page">
+      <h2 class="page-title">Pick your surprise ✨</h2>
+      <div class="choice-grid">
+        <button class="choice-card" data-go="page-quiz">
+          <span class="choice-emoji">💌</span>
+          <span class="choice-title">Message for everyone</span>
+          <span class="choice-sub">You'll need to answer a question 👀</span>
+        </button>
+        <button class="choice-card" data-go="page-code">
+          <span class="choice-emoji">🔐</span>
+          <span class="choice-title">Your secret message</span>
+          <span class="choice-sub">Enter your special code word</span>
+        </button>
+        <button class="choice-card wide" data-go="page-gallery">
+          <span class="choice-emoji">📸</span>
+          <span class="choice-title">Memories</span>
+          <span class="choice-sub">All the photos from the day</span>
+        </button>
+      </div>
+      <button class="btn btn-ghost" data-go="page-welcome">← Back</button>
+    </section>
+
+    <!-- 2b. Gallery -->
+    <section id="page-gallery" class="page">
+      <h2 id="gallery-title" class="page-title"></h2>
+      <p id="gallery-subtitle" class="gallery-subtitle"></p>
+      <button id="btn-shuffle" class="btn btn-secondary" type="button">Surprise me 🎲</button>
+      <div id="gallery-grid" class="gallery-grid"></div>
+      <button class="btn btn-ghost" data-go="page-choice">← Back</button>
+    </section>
+
+    <!-- 3a. Quiz gate -->
+    <section id="page-quiz" class="page">
+      <div class="card">
+        <div id="quiz-emoji" class="big-emoji" aria-hidden="true">🤔</div>
+        <figure class="quiz-photo" hidden>
+          <img id="quiz-photo" alt="The gang" />
+          <figcaption id="quiz-photo-caption"></figcaption>
+        </figure>
+        <h2 id="quiz-question"></h2>
+        <div class="quiz-buttons">
+          <button id="btn-yes" class="btn btn-primary"></button>
+          <button id="btn-no" class="btn btn-secondary"></button>
+        </div>
+        <p id="quiz-tease" class="tease" aria-live="polite"></p>
+      </div>
+      <button class="btn btn-ghost" data-go="page-choice">← Back</button>
+    </section>
+
+    <!-- Random unwrap game shown before a message (gift / balloons / candles / piñata / mole / scratch) -->
+    <section id="page-surprise" class="page">
+      <div class="card surprise-card">
+        <p id="surprise-for" class="friend-label"></p>
+        <h2 id="surprise-title"></h2>
+        <div id="surprise-stage" class="surprise-stage"></div>
+        <p id="surprise-hint" class="surprise-hint" aria-live="polite"></p>
+        <div id="surprise-dots" class="surprise-dots" aria-hidden="true"></div>
+      </div>
+      <button class="btn btn-ghost" data-go="page-choice">← Back</button>
+    </section>
+
+    <!-- 3b. Common message -->
+    <section id="page-common" class="page">
+      <div class="card">
+        <h2 id="common-title"></h2>
+        <p id="common-message" class="message long"></p>
+        <div id="common-photos" class="photos"></div>
+        <button type="button" class="hug-btn"><span class="hug-fill"></span><span class="hug-label"></span></button>
+        <div class="reply-slot" data-ask-name="true"></div>
+      </div>
+      <button class="btn btn-ghost" data-go="page-choice">← Back</button>
+    </section>
+
+    <!-- 4a. Code entry -->
+    <section id="page-code" class="page">
+      <div class="card">
+        <figure class="hero-photo" hidden><img id="personal-photo" alt="Aditi" /><button type="button" id="code-sticker" class="sticker" aria-label="Tap the key">🗝️</button></figure>
+        <p id="personal-intro" class="message"></p>
+        <h2>What's your secret code word?</h2>
+        <form id="code-form" class="code-form" autocomplete="off">
+          <input id="code-input" type="text" placeholder="psst… type it here" aria-label="Secret code word" />
+          <button type="submit" class="btn btn-primary">Unlock 💖</button>
+        </form>
+        <p id="code-error" class="tease" aria-live="polite"></p>
+      </div>
+      <button class="btn btn-ghost" data-go="page-choice">← Back</button>
+    </section>
+
+    <!-- 4b. Personal message -->
+    <section id="page-personal" class="page">
+      <article class="card friend-card">
+        <p class="friend-label">A note just for</p>
+        <h2 id="friend-name"></h2>
+        <p id="friend-message" class="message long"></p>
+        <div id="friend-photos" class="photos"></div>
+        <button type="button" class="hug-btn"><span class="hug-fill"></span><span class="hug-label"></span></button>
+        <div class="reply-slot"></div>
+      </article>
+      <button class="btn btn-ghost" data-go="page-choice">← Back</button>
+    </section>
+  </main>
+
+  <div id="lightbox" class="lightbox" hidden>
+    <figure>
+      <img alt="" />
+      <video controls playsinline preload="metadata" hidden></video>
+      <figcaption></figcaption>
+    </figure>
+  </div>
+
+  <!-- Background music: toggle button + small visible player card -->
+  <button id="music-btn" class="music-btn" type="button" aria-label="Play music" aria-pressed="false" hidden>🎵</button>
+  <aside id="music-card" class="music-card" aria-label="Now playing">
+    <div class="music-head">
+      <span class="music-note">🎶</span>
+      <span class="music-info"><strong id="music-title"></strong><small id="music-caption"></small></span>
+      <button id="music-close" class="music-close" type="button" aria-label="Stop music">✕</button>
+    </div>
+    <div class="music-frame"><div id="yt-player"></div></div>
+  </aside>
+
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,327 @@
+{
+  "_readme": "Edit this file to change the site. Photos/videos are file names inside the photos/ folder (case-sensitive!). Codes are not case-sensitive. 1 or 2 photos per friend; the same photo can be used for multiple friends. A random unwrap game plays before each message (see 'surprises').",
+  "welcome": {
+    "title": "Helloooo besties! 🎀",
+    "message": "It was my birthday and you all made it sooo special 🥹💖\nSo here's a little corner of the internet, made just for you. Ready?",
+    "button": "Open your surprise 🎁",
+    "photo": "aditi_photo_home_page.jpeg"
+  },
+  "quiz": {
+    "question": "Did you have fun today? 🥳",
+    "yes": "Yesss! 💖",
+    "no": "No 🙄",
+    "noEscapes": 3,
+    "teases": [
+      "Nice try 😏",
+      "Woah, too slow! 💨",
+      "Catch me if you can 🏃‍♀️"
+    ],
+    "noGivesUp": "Okay fine… Yes 💖",
+    "gaveUpTease": "Even the No button had fun 😌💖",
+    "photo": "everyone_watching.png",
+    "photoCaption": "The whole gang is waiting for your answer 👀",
+    "gaveUpPhoto": "cafe_gang.png",
+    "gaveUpCaption": "See? Everyone agrees 👍💖"
+  },
+  "common": {
+    "title": "To all of you 💌",
+    "message": "Helloooo...\n\nFeeling overwhelmed with all the love today🥹.. \nThank you so much for everything. Thank you for making time for me. Thank you for being genuinely happy in my happiness. Thank you for being the best dance buddies 💃🏻. Thank you for being so kind, so sweet, so cute and yet so chaotic 🫶🏻. Each one of you holds such an important part in my life now 🪄. Thank you for being the amazing people that you all are 😚. It really means alot to me 🫂. Words may not be enough to express, how I truly feel... But you guys are da best🔥🔥. \n\nMay we always stay close and connected 💗.",
+    "photos": [
+      "group_photo.jpeg",
+      "everyone_dancing.png"
+    ]
+  },
+  "gallery": {
+    "title": "Memories 📸",
+    "subtitle": "A little scrapbook of the day 💕 Tap a photo to see it big!",
+    "marqueeTitle": "✨ Moments from the day ✨",
+    "photos": [
+      {
+        "file": "party_popper.png",
+        "caption": "The surprise attack 🎉"
+      },
+      {
+        "file": "everyone_watching.png",
+        "caption": "Eyes on the surprise 👀"
+      },
+      {
+        "file": "girls_grp_photo.png",
+        "caption": "The girl gang 🎀"
+      },
+      {
+        "file": "everyone_dancing.png",
+        "caption": "Dance floor on fire 🔥💃🏻"
+      },
+      {
+        "file": "for_gallery5.png",
+        "caption": "Dance squad, assemble 🩰"
+      },
+      {
+        "file": "grp_photo2.png",
+        "caption": "The whole fam 🫶"
+      },
+      {
+        "file": "cafe_gang.png",
+        "caption": "Thumbs up squad 👍"
+      },
+      {
+        "file": "for_gallery.png",
+        "caption": "Mirror selfie moment 🪞"
+      },
+      {
+        "file": "for_gallery2.png",
+        "caption": "Mirror selfie, take two 📸"
+      },
+      {
+        "file": "aditi_cake_cutting.png",
+        "caption": "Cake o'clock 🎂"
+      },
+      {
+        "file": "for_collage3.png",
+        "caption": "First bite! 🍰"
+      },
+      {
+        "file": "cake_night.png",
+        "caption": "Another cake, another wish 🎂✨"
+      },
+      {
+        "file": "for_gallery4.png",
+        "caption": "Twinning 🤗"
+      },
+      {
+        "file": "random.png",
+        "caption": "The birthday girl's pout 😗💅"
+      }
+    ]
+  },
+  "personal": {
+    "intro": "Helloooooo\nIf you have reached this page… you have the access to an integral part of Ms. Aditi’s life.\nClick here to view the message tailored just for you. 🫶.",
+    "photo": "aditi_photo_birthday_sash.jpeg"
+  },
+  "music": {
+    "_readme": "Plays from YouTube's official embed starting at 'start' seconds. To use your own audio instead, put an mp3 in the project and set 'file' (e.g. \"music/song.mp3\"). Leave both empty to hide the music button.",
+    "youtubeId": "udSXYzFyqZo",
+    "file": "",
+    "start": 327,
+    "title": "All Too Well (10 Minute Version) 🧣",
+    "caption": "\"It's supposed to be fun turning 21\" 🎂",
+    "autoplay": true
+  },
+  "reply": {
+    "_readme": "Friends can write back from the site; it is emailed to you via web3forms.com. Get a free access key there (just enter your email) and paste it below. Leave empty to hide the reply box.",
+    "web3formsKey": "",
+    "title": "Write back to Aditi 💌",
+    "placeholder": "Type your note here… 🥹",
+    "namePlaceholder": "Your name",
+    "button": "Send 💌",
+    "sending": "Sending… 🕊️",
+    "thanks": "Sent! Aditi will read it soon 🥹💖",
+    "error": "Oops, couldn't send 🥺 Try again?"
+  },
+  "fun": {
+    "_readme": "Little extras around the site: tap the stickers, pop the floating emojis, hold the hug button.",
+    "welcomeSticker": [
+      "🎵 Happy birthday to meee 🎵",
+      "Make a wish! 🌠",
+      "One more slice? 🍰",
+      "21 and fabulous 💅"
+    ],
+    "codeSticker": [
+      "No hints! 🤐",
+      "Psst… it's something about you 👀",
+      "Think think think 🤔"
+    ],
+    "hug": {
+      "label": "Hold for a hug 🫂",
+      "early": "Hold a bit longer! 🤏",
+      "done": "Hug delivered! Aditi felt that 🥹💗",
+      "earlyPhoto": "uffo.png",
+      "earlyCaption": "Uffo! Itna sa hug? 😤",
+      "donePhoto": "hug_received.png",
+      "doneCaption": "Hug received 🥹💗"
+    },
+    "shuffle": "Surprise me 🎲",
+    "codeJokes": {
+      "_readme": "Funny replies when someone types one of these instead of their code (lowercase).",
+      "aditi": "That's MY name, silly 😂",
+      "password": "'password'? Really? 🙄",
+      "hint": "No hints! 🤐",
+      "birthday": "Nice try, birthday is not a code 🎂😜",
+      "21": "Yes I'm 21, but that's not your code 💅"
+    },
+    "wrongCodePhoto": "random.png",
+    "wrongCodeCaption": "Hmph. Wrong code 😒"
+  },
+  "surprises": {
+    "_readme": "A random unwrap game plays before every message (never the same one twice in a row). Remove types from 'pool' to disable them. To force one game for a friend, add \"surprise\": \"pinata\" to that friend.",
+    "pool": [
+      "gift",
+      "balloons",
+      "candles",
+      "pinata",
+      "mole",
+      "scratch"
+    ],
+    "doneLine": "Yayyy! It's yours 💖",
+    "gift": {
+      "title": "A gift for you 🎁",
+      "lines": [
+        "Tap the box to open it 🎁",
+        "Oh? There's another box inside 😏",
+        "Hehe, and another one 🙈",
+        "Okay okay… this is the last one, promise 🤭"
+      ]
+    },
+    "balloons": {
+      "title": "Pick a balloon! 🎈",
+      "intro": "Only ONE balloon has your message… choose wisely 👀",
+      "wrong": [
+        "Empty! 🙈",
+        "Nope, just air 💨",
+        "Not this one 😜",
+        "Hehe, wrong again 🤭"
+      ],
+      "wait": "Penalty! Wait {s}s ⏳",
+      "retry": "Okay, try again… 🤞",
+      "penaltySeconds": 3
+    },
+    "candles": {
+      "title": "Make a wish 🌠",
+      "lines": [
+        "Close your eyes, make a wish… then blow out the candles! 🕯️",
+        "Whoosh! 💨",
+        "Keep blowing! 😮‍💨",
+        "One more… 🌬️"
+      ],
+      "mic": "🎤 Blow for real"
+    },
+    "pinata": {
+      "title": "Smash the piñata! 🪅",
+      "lines": [
+        "Whack it to get your message out! 🪅",
+        "POW! Harder! 💪",
+        "It's cracking… 👀",
+        "One more good whack! 💥"
+      ]
+    },
+    "mole": {
+      "title": "Bonk the hamster! 🐹",
+      "lines": [
+        "He stole your message! Bonk him when he pops up 🔨",
+        "BONK! He's back for more 😵",
+        "He's getting faster 👀",
+        "Last bonk! 💪"
+      ],
+      "miss": [
+        "Missed! 😜",
+        "Too slow! 🐢",
+        "He was right there 🙈"
+      ]
+    },
+    "scratch": {
+      "title": "Scratch card ✨",
+      "intro": "Scratch the card to reveal your prize 🪙",
+      "cover": "Scratch me ✨",
+      "prize": "💌 You won… a message!",
+      "progress": "Keep scratching… 👀"
+    }
+  },
+  "friends": [
+    {
+      "name": "Ragini",
+      "code": "girlsgirl",
+      "photos": [
+        "ragini.jpeg"
+      ],
+      "message": "Hi Ragini,\nThank you so much for today 🥹. Thank you for making time and travelling all the way here today, only to be a part of my happiness even though it was a working day today. Managing office and the party all at once. You are such a sweet person dear 🫶🏻. Always there for everyone. You really are a girl’s girl 💖.\nDancing with you was so fun too. It was a blast!!! 💃🏻🔥 Feeling overwhelmed with all the love 🫂.\nMay we always stay connected this way 💖.\nWe will soon embark a new journey of our lives. Wish you all the very best for the same. May you get all the success and happiness in the world! 💖."
+    },
+    {
+      "name": "Vishwadeep",
+      "code": "unomaster",
+      "photos": [
+        "atharva_vishwadeep.jpeg"
+      ],
+      "message": "Hi Vishwadeep,\nToday was so fun 🥳. I was more than surprised to see you all there today. Always love the fun spirit that you carry (Specially while playing UNO LOL XD) 🃏. Had a great time today. The celebration, the food and cherry on top of the cake: the dance!!! 💃🏻 Especially, the great dancer that you are, really lit up the dance floor 🔥. Let us shoot more dance videos before college ends😊.\nGrateful to have a friend like you 😊"
+    },
+    {
+      "name": "Toheed",
+      "code": "jethaniji",
+      "photos": [
+        "toheed.jpeg"
+      ],
+      "message": "Jethani ji namaste!!!\nPaye lagu….\nAapke aagman se hamare janmdin mai char nhi 8 chand lag gaye!!! 🌙✨ Isi tarah apna ashirvaad ham par banaye rakhe 🙇‍♀️.\nAnyways jokes aside:\nAap shayd kal ghr chale gye the na. Aap itni dur se aaye specially. Thank you so much 🥹. Thank you so much for the deco too. Loved the colour of birthday banner specially. So, sparkly too!!! ✨ Thanksssss. And the dance XD. Maza aaya hehehe 💃🏻. Had lots of fun. Hope we stay connected the same way ahead. 😊\n\nPS: Par ek baat ka ghum reh gaya. Jeth ji kahi nazar na aaye. Agli bar unhe bhi laiyega 🤭."
+    },
+    {
+      "name": "Sakshi",
+      "code": "the_nightingale",
+      "photos": [
+        "dnyanada_sakshi.jpeg"
+      ],
+      "message": "Hiiiii Sakshi,\nFirst of: thank you so much for the triple celebration XD 💖. I mean, the efforts. Hehe. Loved it all 🫶🏻. Thank you so much dear. And efforts ki baat kr he rahe hai toh…\n\nThank you so much for making time for this alongside managing ur office work, given it was a working day. Thank you so much for all your love and kindness 🫂. Plus, its always a pleasure to dance with you. You are always spot on with the hook steps hehehehehe 😊\nYou are a very simple, kind-hearted person who always radiates warmth and happiness. Love that about you 😊\nPS: I’ll forever be a fan your singing 🎤.. Bless our ears with that amazing voice of yours 🪄. Love ya 💖"
+    },
+    {
+      "name": "Samruddhi",
+      "code": "twinning",
+      "photos": [
+        "sai_samruddhi.jpeg"
+      ],
+      "message": "Yo Sam,\nWhat’s up. My twinnnning partner!! 👯‍♀️\nThank you so much for all the love. Thank you for coming. Forever my dance buddy 💃🏻. Be it the first year freshers, the wlug farewell parties or this. Such an amazing dancer. So, simple yet elegant. You are always so calm, so understanding and also so COOOOL 😎. Also, love the hangouts not just at college but ESPECIALLY at your house. It’s so fun 🫶🏻.\nThank you for the calmness and warmth you bring with you. 😊\n\nBTW: I love your outfits ✨✨"
+    },
+    {
+      "name": "Hari",
+      "code": "personal_stylist",
+      "photos": [
+        "tanvi_hari.jpeg"
+      ],
+      "message": "Yo Hari,\nGurllll, words would really can’t express how greatly I feel for you. Where in this zalim, selfish zamana will you ever find a girl so pretty, who carries herself so elegantly, so calm and yet so selfless, so kind, so sweet and understanding. No! You won’t find another one. There’s just this one PIECE!!!! 💎\nWhen it’s abt getting me ready, without a second though you run over with ur makeup kit, your accessories and everything!! The other day when you brought ur golden watch too!!! I really was so moved!!! 🥹 My personal stylist 😭\nChalo ye toh pehle ki baate. Aaj ki baat. Thank you so much for all the love dear. You literally celebrated my bday thrice 💖. Har thodi der mai hari ko he cake khila rhi hu. Hehehehehe 🍰. Yesterday night was really unexpected. 🥰\nSo, this message can literally go on for ever but to summarise aaj ki cheeze.\nThank u so much for being so supportiveeee. Runnign to me everytime I broke down into tears. Motivating me to say a few words in front of everyone when I really wanted to but didn’t know how to :) Love spending time with you. Specially when we go out for EATINGGGGGGG XD 🍕.\nMove to Pune sooooonnnn we’ll have a blast dear 🔥. I wish you get the best things in life :) :) :) Wish u all the best for everything u aim for. After all we always save the best for the last right!!! 💗"
+    },
+    {
+      "name": "Tanvi",
+      "code": "prn66",
+      "photos": [
+        "tanvi_hari.jpeg"
+      ],
+      "message": "Yo Bro!!\nTere liye toh kya he likhu. PRN 66!! My IT benchmate! My Friend! My close close close friend! My roommate! My colleague!! My accomplice in crime! My relationship counseller! Pretty much the person I rant about everything to. My personal taxi 🚕 hehehe. Wouldn’t talk abt the other things for now! [Warna toh tum itni amazing ho ki mai tumhare bare mai he likhti reh jaungi 😭 😂]\nThank you loads and loads and loads for making time for me today. I understand how difficult it can be to get permission to hang out n stuff when u live at home and have exams and college and everything to take care of. Mujhe dur reh ke permssions ni milti. Tu toh hamare liye har bar ghar pr daat khati hogi. And balancing work and the party together, isn’t that easy either. People thin its just loggin in n disappearing but it’s not that simple. Thank you a million times for everything u do for me 🥹. I love you to infinity dear 🫂💗.\nPS: The one meme that suits u way too much: So beautiful, so elegant, just looking like a wow XD ✨"
+    },
+    {
+      "name": "Sai",
+      "code": "nirmala_sitaraman",
+      "photos": [
+        "sai_samruddhi.jpeg"
+      ],
+      "message": "Yo Sai,\nThank you so much for everything today dear. You guys literally celebrated my day thrice. I’m so … OUT OF WORDS… 🥹 Thank you tonnes dear 🫶🏻. Also, shayd ghr jane mai bhi late ua hoga aapko given the celebration. Thank you so much for being a part of my happiness. Thank you so much for being so genuine, so calm, peaceful and such an amazing person. Loved dancing with you today 💃🏻. Also, didn’t get a chance to say this but you looked so pretty prettyyy. 🥰🥰\nWish you all the best for your future endevaours. Have a blast at Aspect Ratio. God has planned really great things for u in life 💖.\n\nPS: Nirmala mam thoda tax kam ho sake toh… 🙏😂"
+    },
+    {
+      "name": "Atharva",
+      "code": "rm_for_a_reason",
+      "photos": [
+        "atharva_vishwadeep.jpeg"
+      ],
+      "message": "Pranam Guruji,\nMaza marathi cha abhyas challa aahe. Me azun marathi shikayla prayatna karat aahe. Kahi chukicha bolli tar samjhun ghya 😭😭😭\nI tried okay! I really tried to write more things in marathi but andar ki bhavna vyakt ni ho pa ri!!!!\nWORK SPENT IN TRANSALATION >WORK SPENT BY EMOTIONAL EFFORT\nSo, here goes:\nThank you so muchhh for everything: every single day until now, obviously today, and for all the days to come😊.\nThank you for helping plan this amazing amazing Birthday Bash. Be it the decoration materials, the venue and everything. Obviously, the dance was so funn. The celebration was top notch 🔥. Everything turned out so well.\nYou are the unsung hero of the group!! 🦸‍♂️ The one who organizes everything, arranges everything!! Be it the venue, the bookings, the arrangements, the transport. EVERY SINGLE THING. Still so down to earth, and so respectful. You are literally a born REVENUE MANAGER!!!! 📈 You always have that happy, fun spirit with you. Always a pleasure to interact with you :) Always be the same ✨. Wish you the best for all your future endeavours. God has definitely planned really great things for you in life ✨✨.\nHope we always stay connected!! 💗\n#RM_for_a_reason"
+    },
+    {
+      "name": "Ashutosh",
+      "code": "forever_dj",
+      "photos": [
+        "ashutosh.jpeg"
+      ],
+      "message": "Aaaaa…..aaaaaaa….aaaaaa\nAaaaaaachuuuuuuuuuuuTochhhhhhhhh!!!! 🤧\nHiiiii there!!\nThank you so much for everyhting today, and everyday. Such a fun, thoughtful and respectful person to hang out with. Yes, observation skills of a FoRenSic deTEcTIvE!! 🕵️‍♀️\nIt’s fun to hang out with u over meals, movies and other occasions!! [The list could go on]\nAnywhoooo, THANK YOU so much for the amazing party today. The forever DJ!! May your Spotify Premium Membership never end 🎶. Hehehehhehe. A great great photographer 📸. And u are always up for funny photo shoots too lol.\nGrateful to have a friend like you ✨✨\nMay you achieve great success in life. May god relieve you of your FOMO :) And may you find your match on HINGE before this December ends XD XD 💘.\nSab Pune aa jao fas fas!! 🏃‍♂️💨\n#Shing_Bhujiya_DJ_Rocksss 🤘🎧"
+    },
+    {
+      "name": "Dnyanada",
+      "code": "nandu_bhide",
+      "photos": [
+        "dnyanada_sakshi.jpeg"
+      ],
+      "message": "Hi Dnyanada!!!\nThank you so much for all your love today and everyday :) Right from the first year, it has always been so much fun to hang out with you 🫶🏻. The times when we practised for IT Freshers, the traditional days, the usual hangouts, the times we play UNO together, the time we went to the turf. I had a blast today for real 🔥. Thank you so much for making time today and making my 21st birthday so memorable 🥹. Had a great time today grooving to the beats with you. Still smiling and thinking about how much fun we had dancing to the Dilruba Dilhaseen sequence 💃🏻. Looking forward to more fun hangouts with you.\n\nPS: You are such a sport dear. Always so lively and cheerful, always full of energy. I wish you reach great success in life and may god shower his blessings upon you ✨."
+    },
+    {
+      "name": "Aadi",
+      "code": "antiquepiece",
+      "photos": [
+        "aadi.jpeg"
+      ],
+      "message": "Hello Saheli\nKaisi ho tum!\nTum toh janti ho ki aaj ka din mera SUPPPPERRRRRRRRRRRR se bhi UPARRRRRRRRRRRRRR gaya. And that is all thanks to that one guy who is always by my side, no matter how much I scold him or hgefhfbrycgnhefmri him. I can’t even express just how happy I am today. I’m overwhelmed. I’m overjoyed. I’m on cloud NINE ☁️💗.\n\nWhere could the UNIVERSE ever find another GUY like you!!!???? 🌌\nNahi. Tu ek he hai. ANTIQUE PIECE 💖. Ab tumhari tareef kya karu. Ye sab toh mai tumhe already bata chuki. Hai na. Aapki tareef krne lagungi toh ye hath thak jaege pr tareef khtm ni hogi. So, signing off now!!! 🫡\n\n\nBut seriously!!! Duniya ki sariiiiii khushiya tujhe mile. Such a pure pure soul. Uffffsss 🥹💗."
+    }
+  ]
+}
