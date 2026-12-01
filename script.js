@@ -1119,9 +1119,10 @@
     btn.addEventListener("pointerdown", (e) => {
       if (done) return;
       e.preventDefault();
+      // Keep receiving this pointer's events even if the finger drifts or the layout shifts
+      try { btn.setPointerCapture(e.pointerId); } catch (_) {}
       start = performance.now();
       btn.classList.add("holding");
-      react._set(null);
       raf = requestAnimationFrame(step);
     });
     const release = () => {
@@ -1136,7 +1137,7 @@
         if (!done && !btn.classList.contains("holding")) label.textContent = hugCfg.label || "Hold for a hug 🫂";
       }, 1500);
     };
-    ["pointerup", "pointerleave", "pointercancel"].forEach((ev) => btn.addEventListener(ev, release));
+    ["pointerup", "pointercancel"].forEach((ev) => btn.addEventListener(ev, release));
     btn.addEventListener("contextmenu", (e) => e.preventDefault());
     // Keyboard users can't "hold", so Enter/Space just sends the hug
     btn.addEventListener("click", (e) => {
