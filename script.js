@@ -61,6 +61,7 @@
     // Leaving the unwrap game cancels it, so it can't jump to a message later
     if (pageId !== "page-surprise") surpriseToken++;
     document.querySelectorAll(".page").forEach((p) => p.classList.toggle("active", p.id === pageId));
+    $("music-hint").hidden = pageId !== "page-welcome" || $("music-btn").hidden;
     if (pageId === "page-quiz") resetNoButton();
     else hideNoButton();
     if (pageId === "page-code") {
@@ -1277,6 +1278,8 @@
     tag.src = "https://www.youtube.com/iframe_api";
     document.head.appendChild(tag);
   }
+
+  $("music-hint").hidden = musicBtn.hidden;
 
   const musicPlaying = () => (audio ? !audio.paused : ytReady && yt.getPlayerState() === YT.PlayerState.PLAYING);
   function playMusic() {

@@ -25,7 +25,7 @@
   },
   "common": {
     "title": "To all of you 💌",
-    "message": "Helloooo...\n\nFeeling overwhelmed with all the love today🥹.. \nThank you so much for everything. Thank you for making time for me. Thank you for being genuinely happy in my happiness. Thank you for being the best dance buddies 💃🏻. Thank you for being so kind, so sweet, so cute and yet so chaotic 🫶🏻. Each one of you holds such an important part in my life now 🪄. Thank you for being the amazing people that you all are 😚. It really means alot to me 🫂. Words may not be enough to express, how I truly feel... But you guys are da best🔥🔥. \n\nMay we always stay close and connected 💗.",
+    "message": "Helloooo...\n\nFeeling overwhelmed with all the love today🥹.. \nThank you so much for everything. Thank you for making time for me. Thank you for being genuinely happy in my happiness. Thank you for being the best dance buddies 💃🏻. Thank you for being so kind, so sweet, so cute and yet so chaotic 🫶🏻. Each one of you holds such an important part in my life now 🪄. Thank you for being the amazing people that you all are 😚. It really means alot to me 🫂. \n\n Today, some of you travelled here all the way from home, some managed their office schedules alongside this, some put together the deco so well.  \n\n Words may not be enough to express, how I truly feel... But you guys are da best🔥🔥. \n\nMay we always stay close and connected 💗.",
     "photos": [
       "group_photo.jpeg",
       "everyone_dancing.png"
@@ -42,7 +42,7 @@
       },
       {
         "file": "everyone_watching.png",
-        "caption": "Eyes on the surprise 👀"
+        "caption": "Say Cheeeeeeeeese 👀"
       },
       {
         "file": "girls_grp_photo.png",
@@ -78,11 +78,11 @@
       },
       {
         "file": "for_collage3.png",
-        "caption": "First bite! 🍰"
+        "caption": "Cakeee timeee! 🍰"
       },
       {
         "file": "cake_night.png",
-        "caption": "Another cake, another wish 🎂✨"
+        "caption": "Hello frands, cake khalo! 🎂✨"
       },
       {
         "file": "for_gallery4.png",
@@ -90,7 +90,7 @@
       },
       {
         "file": "random.png",
-        "caption": "The birthday girl's pout 😗💅"
+        "caption": "Hiiiiiiiiii All😗💅"
       }
     ]
   },
@@ -102,7 +102,7 @@
     "_readme": "Plays from YouTube's official embed starting at 'start' seconds. To use your own audio instead, put an mp3 in the project and set 'file' (e.g. \"music/song.mp3\"). Leave both empty to hide the music button.",
     "youtubeId": "udSXYzFyqZo",
     "file": "",
-    "start": 327,
+    "start": 341,
     "title": "All Too Well (10 Minute Version) 🧣",
     "caption": "\"It's supposed to be fun turning 21\" 🎂",
     "autoplay": true
@@ -229,7 +229,7 @@
   "friends": [
     {
       "name": "Vaishnavi",
-      "code": "miss_osmosAI",
+      "code": "Miss OsmosAI",
       "photos": [
         "cake_night.png"
       ],
@@ -237,7 +237,7 @@
     },
     {
       "name": "Ragini",
-      "code": "girlsgirl",
+      "code": "PTC Rocks",
       "photos": [
         "ragini.jpeg"
       ],
@@ -245,7 +245,7 @@
     },
     {
       "name": "Vishwadeep",
-      "code": "unomaster",
+      "code": "UNO Master",
       "photos": [
         "atharva_vishwadeep.jpeg"
       ],
@@ -253,7 +253,7 @@
     },
     {
       "name": "Toheed",
-      "code": "jethaniji",
+      "code": "Jethaniji",
       "photos": [
         "toheed.jpeg"
       ],
@@ -261,7 +261,7 @@
     },
     {
       "name": "Sakshi",
-      "code": "the_nightingale",
+      "code": "Shreya Ghosal of WCE",
       "photos": [
         "dnyanada_sakshi.jpeg"
       ],
@@ -269,7 +269,7 @@
     },
     {
       "name": "Samruddhi",
-      "code": "twinning",
+      "code": "PD Rocks",
       "photos": [
         "sai_samruddhi.jpeg"
       ],
@@ -277,7 +277,7 @@
     },
     {
       "name": "Hari",
-      "code": "personal_stylist",
+      "code": "Personal Stylist",
       "photos": [
         "tanvi_hari.jpeg"
       ],
@@ -285,7 +285,7 @@
     },
     {
       "name": "Tanvi",
-      "code": "prn66",
+      "code": "Pinky Diwan",
       "photos": [
         "tanvi_hari.jpeg"
       ],
@@ -293,7 +293,7 @@
     },
     {
       "name": "Sai",
-      "code": "nirmala_sitaraman",
+      "code": "Nirmala Sitaraman",
       "photos": [
         "sai_samruddhi.jpeg"
       ],
@@ -301,7 +301,7 @@
     },
     {
       "name": "Atharva",
-      "code": "rm_for_a_reason",
+      "code": "RM for a Reason",
       "photos": [
         "atharva_vishwadeep.jpeg"
       ],
@@ -309,7 +309,7 @@
     },
     {
       "name": "Ashutosh",
-      "code": "forever_dj",
+      "code": "Mr Forever DJ",
       "photos": [
         "ashutosh.jpeg"
       ],
@@ -317,7 +317,7 @@
     },
     {
       "name": "Dnyanada",
-      "code": "nandu_bhide",
+      "code": "Nandu Bhide",
       "photos": [
         "dnyanada_sakshi.jpeg"
       ],
@@ -325,7 +325,7 @@
     },
     {
       "name": "Aadi",
-      "code": "antiquepiece",
+      "code": "Antique Piece",
       "photos": [
         "aadi.jpeg"
       ],
