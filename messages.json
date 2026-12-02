@@ -119,7 +119,7 @@
     "error": "Oops, couldn't send 🥺 Try again?"
   },
   "fun": {
-    "_readme": "Little extras around the site: tap the stickers, pop the floating emojis, hold the hug button.",
+    "_readme": "Little extras around the site: tap the stickers, pop the floating emojis, tap then hold the hug button.",
     "welcomeSticker": [
       "🎵 Happy birthday to meee 🎵",
       "Make a wish! 🌠",
@@ -132,8 +132,9 @@
       "Think think think 🤔"
     ],
     "hug": {
-      "label": "Hold for a hug 🫂",
-      "early": "Hold a bit longer! 🤏",
+      "label": "Tap for a hug 🫂",
+      "early": "Ittu sa hug? Hold a bit longer! 🤏",
+      "holding": "Hold a bit longer… 🫂",
       "done": "Hug delivered! Aditi felt that 🥹💗",
       "earlyPhoto": "uffo.png",
       "earlyCaption": "Uffo! Itna sa hug? 😤",
@@ -193,7 +194,15 @@
         "Keep blowing! 😮‍💨",
         "One more… 🌬️"
       ],
-      "mic": "🎤 Blow for real"
+      "mic": "🎤 Enable mic to blow",
+      "hints": [
+        "Enable the mic, choose Allow, then blow! Your phone isn't a cake, no biting please 😂",
+        "Mic on + Allow = birthday wind machine 🌬️ Or tap the candles if you're out of puff!",
+        "Let the mic hear your whoooosh! Choose Allow first. No need to spit on the screen 😭"
+      ],
+      "permission": "Choose Allow in your browser's microphone prompt. Your wish needs a little wind! 🌬️",
+      "denied": "Mic unavailable? No stress, tap the candles. Your wish still counts! 🕯️💗",
+      "listening": "Blow towards your mic! Singing happy birthday is cute, but we need a whoooosh 😮‍💨"
     },
     "pinata": {
       "title": "Smash the piñata! 🪅",

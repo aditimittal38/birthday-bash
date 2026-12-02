@@ -4,6 +4,14 @@
   const PHOTO_DIR = "photos/";
   const isVideo = (file) => /\.(mp4|webm|m4v|mov)$/i.test(file || "");
   let surpriseToken = 0;
+  function shuffled(items) {
+    const result = items.slice();
+    for (let i = result.length - 1; i > 0; i--) {
+      const j = Math.floor(Math.random() * (i + 1));
+      [result[i], result[j]] = [result[j], result[i]];
+    }
+    return result;
+  }
 
   let cfg;
   try {
@@ -70,6 +78,9 @@
       showWrongCodePhoto(false);
     }
     const page = $(pageId);
+    if (pageId === "page-gallery") {
+      shuffled(Array.from($("gallery-grid").children)).forEach((item) => $("gallery-grid").appendChild(item));
+    }
     page.querySelectorAll(".hug-btn").forEach((b) => b._reset && b._reset());
     page.querySelectorAll(".reply-box").forEach((b) => b._reset && b._reset());
     window.scrollTo({ top: 0, behavior: "smooth" });
@@ -129,7 +140,7 @@
 
   // ---------- Gallery: scrolling strip on the home page + full gallery page ----------
   const gallery = cfg.gallery || { photos: [] };
-  const galleryPhotos = (gallery.photos || []).map((p) => (typeof p === "string" ? { file: p, caption: "" } : p));
+  const galleryPhotos = shuffled((gallery.photos || []).map((p) => (typeof p === "string" ? { file: p, caption: "" } : p)));
 
   // Videos (mp4/webm) show their first frame (or a `poster` photo) with a ▶ badge
   function makeVideoThumb(p, alt) {
@@ -452,7 +463,15 @@
         stream = audioCtx = null;
         row.style.removeProperty("--wind");
       }
-      if (!(navigator.mediaDevices && navigator.mediaDevices.getUserMedia)) return;
+      const micHint = document.createElement("p");
+      micHint.className = "mic-hint";
+      micHint.setAttribute("aria-live", "polite");
+      micHint.textContent = pick(ctx.conf.hints || ["Enable the mic and choose Allow, then blow! Or just tap the candles."]);
+      stage.appendChild(micHint);
+      if (!(navigator.mediaDevices && navigator.mediaDevices.getUserMedia)) {
+        micHint.textContent = "Mic needs HTTPS or localhost. You can still tap the candles! 🕯️";
+        return;
+      }
       const mic = document.createElement("button");
       mic.type = "button";
       mic.className = "mic-btn";
@@ -460,14 +479,18 @@
       stage.appendChild(mic);
       mic.addEventListener("click", async () => {
         mic.disabled = true;
+        micHint.textContent = ctx.conf.permission || "Choose Allow in your browser's microphone prompt, then blow! 🌬️";
         try {
           stream = await navigator.mediaDevices.getUserMedia({ audio: { echoCancellation: false, noiseSuppression: false } });
         } catch (err) {
+          console.warn("Microphone permission or access failed:", err);
           mic.textContent = "No mic? Just tap them 🕯️";
+          micHint.textContent = ctx.conf.denied || "Mic unavailable. Tap the candles instead, your wish still counts! 🕯️";
           return;
         }
         if (!ctx.alive()) return stopMic();
         mic.textContent = "Listening… blow! 🌬️";
+        micHint.textContent = ctx.conf.listening || "Blow towards your mic. Birthday wishes need wind, not words! 😮‍💨";
         mic.classList.add("listening");
         audioCtx = new (window.AudioContext || window.webkitAudioContext)();
         const analyser = audioCtx.createAnalyser();
@@ -771,10 +794,13 @@
   let gaveUp = false;
 
   function randomSpot() {
-    const pad = 16;
+    const pad = 32;
     const r = noBtn.getBoundingClientRect();
     const maxX = Math.max(pad, window.innerWidth - r.width - pad);
-    const maxY = Math.max(pad, window.innerHeight - r.height - pad);
+    let bottom = window.innerHeight;
+    if (!$("music-btn").hidden) bottom = Math.min(bottom, $("music-btn").getBoundingClientRect().top);
+    if ($("music-card").classList.contains("show")) bottom = Math.min(bottom, $("music-card").getBoundingClientRect().top);
+    const maxY = Math.max(pad, bottom - r.height - pad);
     let x, y, tries = 0;
     // Pick a spot far enough away so it really "runs"
     do {
@@ -910,6 +936,13 @@
   function hideNoButton() {
     dockNoButton();
   }
+  window.addEventListener("resize", () => {
+    if (noBtn.classList.contains("runaway")) {
+      noBtn.getAnimations().forEach((a) => a.cancel());
+      const { x, y } = randomSpot();
+      place(x, y);
+    }
+  });
 
   noBtn.addEventListener("mouseenter", runAway);
   noBtn.addEventListener("touchstart", runAway, { passive: false });
@@ -996,6 +1029,15 @@
 
   // ---------- Tap the floating emojis to pop them ----------
   let pops = 0;
+  function popFloaty(hit, x, y) {
+    burst(fx, [hit.textContent, "✨"], 6, x, y);
+    pops++;
+    popText(fx, pops % 10 === 0 ? `${pops} popped! Bubble queen 👑` : pick(["beep!", "bop!", "pop!", "boop!", "hehe"]), x, y);
+    hit.style.animation = "none";
+    void hit.offsetWidth;
+    hit.style.animation = "";
+    hit.style.left = Math.random() * 100 + "vw";
+  }
   document.addEventListener("pointerdown", (e) => {
     if (e.target.closest("button, a, input, textarea, figure, canvas, video, .card, .lightbox, .music-card, .marquee, .surprise-stage")) return;
     const slop = 16;
@@ -1004,14 +1046,7 @@
       return e.clientX > r.left - slop && e.clientX < r.right + slop && e.clientY > r.top - slop && e.clientY < r.bottom + slop;
     });
     if (!hit) return;
-    burst(fx, [hit.textContent, "✨"], 6, e.clientX, e.clientY);
-    pops++;
-    popText(fx, pops % 10 === 0 ? `${pops} popped! Bubble queen 👑` : pick(["pop!", "boop!", "✨", "hehe"]), e.clientX, e.clientY);
-    // Send it back to the bottom so it floats up again
-    hit.style.animation = "none";
-    void hit.offsetWidth;
-    hit.style.animation = "";
-    hit.style.left = Math.random() * 100 + "vw";
+    popFloaty(hit, e.clientX, e.clientY);
   });
 
   // ---------- Stickers that talk when tapped ----------
@@ -1091,16 +1126,23 @@
     let start = 0;
     let raf = 0;
     let done = false;
+    let tapped = false;
+    let pointerId = null;
     const setFill = (p) => (fill.style.transform = `scaleX(${p})`);
     btn._reset = () => {
+      cancelAnimationFrame(raf);
+      if (pointerId !== null && btn.hasPointerCapture(pointerId)) btn.releasePointerCapture(pointerId);
+      pointerId = null;
       done = false;
+      tapped = false;
       btn.classList.remove("done", "holding");
       setFill(0);
       react._set(null);
-      label.textContent = hugCfg.label || "Hold for a hug 🫂";
+      label.textContent = hugCfg.label || "Tap for a hug 🫂";
     };
     btn._reset();
     const finish = () => {
+      cancelAnimationFrame(raf);
       done = true;
       btn.classList.remove("holding");
       btn.classList.add("done");
@@ -1118,31 +1160,44 @@
       else raf = requestAnimationFrame(step);
     };
     btn.addEventListener("pointerdown", (e) => {
-      if (done) return;
+      if (done || pointerId !== null || !e.isPrimary || e.button !== 0) return;
       e.preventDefault();
-      // Keep receiving this pointer's events even if the finger drifts or the layout shifts
-      try { btn.setPointerCapture(e.pointerId); } catch (_) {}
+      btn.setPointerCapture(e.pointerId);
+      pointerId = e.pointerId;
+      if (!tapped) return;
       start = performance.now();
       btn.classList.add("holding");
+      label.textContent = hugCfg.holding || "Hold a bit longer! 🤏";
       raf = requestAnimationFrame(step);
     });
-    const release = () => {
+    const tinyHug = () => {
+      tapped = true;
+      label.textContent = hugCfg.early || "Ittu sa hug? Hold a bit longer! 🤏";
+      react._set(hugCfg.earlyPhoto, hugCfg.earlyCaption);
+    };
+    const release = (e) => {
+      if (e.pointerId !== pointerId) return;
+      pointerId = null;
+      if (done) return;
+      if (!tapped) {
+        if (e.type === "pointerup") tinyHug();
+        return;
+      }
       if (!btn.classList.contains("holding")) return;
       btn.classList.remove("holding");
       cancelAnimationFrame(raf);
       if (done) return;
       setFill(0);
-      label.textContent = hugCfg.early || "Hold a bit longer! 🤏";
-      react._set(hugCfg.earlyPhoto, hugCfg.earlyCaption);
-      setTimeout(() => {
-        if (!done && !btn.classList.contains("holding")) label.textContent = hugCfg.label || "Hold for a hug 🫂";
-      }, 1500);
+      tinyHug();
     };
-    ["pointerup", "pointercancel"].forEach((ev) => btn.addEventListener(ev, release));
+    ["pointerup", "pointercancel", "lostpointercapture"].forEach((ev) => btn.addEventListener(ev, release));
     btn.addEventListener("contextmenu", (e) => e.preventDefault());
     // Keyboard users can't "hold", so Enter/Space just sends the hug
     btn.addEventListener("click", (e) => {
-      if (e.detail === 0 && !done) finish();
+      if (e.detail === 0 && !done) {
+        if (!tapped) tinyHug();
+        else finish();
+      }
     });
   });
 
@@ -1233,6 +1288,11 @@
   function showCard(on) {
     musicCard.classList.toggle("show", on);
     document.body.classList.toggle("music-open", on);
+    if (on && noBtn.classList.contains("runaway")) {
+      noBtn.getAnimations().forEach((a) => a.cancel());
+      const { x, y } = randomSpot();
+      place(x, y);
+    }
   }
 
   if (musicCfg.file) {
@@ -1312,4 +1372,5 @@
     setMusicUi(false);
     showCard(false);
   });
+
 })();
